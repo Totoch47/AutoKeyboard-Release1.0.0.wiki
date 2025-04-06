@@ -18,6 +18,7 @@ Boucle : Activez ou désactivez la répétition en boucle
 
 Raccourci : Définissez une touche globale pour démarrer/arrêter l'exécution
 
+    ---------------------------------------
 
 🚀 **Utilisation rapide :**
 
@@ -29,6 +30,7 @@ Définissez un délai personnalisé (en secondes) entre chaque exécution
 
 Cliquez sur “Ajouter Touche”
 
+    ---------------------------------------
 
 🖱️ **Configurer les clics de souris :**
 
@@ -42,7 +44,7 @@ Droit : clics droit en boucle
 
 Choisissez un délai entre les clics
 
-
+    ---------------------------------------
 
 🔁 **Activer/Désactiver la boucle : **
 
@@ -52,7 +54,7 @@ Dans la section "3. Boucle", cochez ou décochez "Activer la boucle"
 
 ❌ Décoché = exécution unique de chaque action
 
-
+    ---------------------------------------
 
 ⌨️ **Définir le raccourci global : **
 
@@ -60,8 +62,7 @@ Dans la section "4. Raccourci", entrez la touche à utiliser pour démarrer/arr�
 
 Par défaut : F8
 
-
-
+    ---------------------------------------
 
 ▶️ **Lancer ou arrêter l'exécution : **
 
@@ -71,7 +72,7 @@ Cliquez sur "Arrêter" pour arrêter
 
 Ou utilisez le raccourci clavier global
 
-
+    ---------------------------------------
 
 📦 **Version Pro : **
 
@@ -85,7 +86,7 @@ Ajout de plus de 2 touches
 
 ➡️ Disponible à 1€ prochainement.
 
-
+    ---------------------------------------
 
 ❓ **Questions fréquentes (FAQ) : **
 
