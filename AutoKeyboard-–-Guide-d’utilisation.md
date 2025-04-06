@@ -1,4 +1,4 @@
-                                             📘 **Wiki – Utilisation de AutoKeyboard**
+                                             📘 ### Wiki – Utilisation de AutoKeyboard
 
 
 🎯 **Qu'est-ce qu'AutoKeyboard ?**
