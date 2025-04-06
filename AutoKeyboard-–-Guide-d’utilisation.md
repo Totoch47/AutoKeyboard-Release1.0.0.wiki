@@ -1,12 +1,12 @@
-                                             📘 Wiki – Utilisation de AutoKeyboard
+                                             📘 **Wiki – Utilisation de AutoKeyboard**
 
 
-🎯 Qu'est-ce qu'AutoKeyboard ?
+🎯 **Qu'est-ce qu'AutoKeyboard ?**
 
 AutoKeyboard est un outil simple et intuitif permettant d’automatiser des actions clavier et souris, avec possibilité de les exécuter en boucle, à l’aide d’un raccourci clavier.
 
 
-🖥️ Interface générale :
+🖥️ **Interface générale :**
 
 L’interface est divisée en 4 sections principales :
 
@@ -19,7 +19,7 @@ Boucle : Activez ou désactivez la répétition en boucle
 Raccourci : Définissez une touche globale pour démarrer/arrêter l'exécution
 
 
-🚀 Utilisation rapide :
+🚀 **Utilisation rapide :**
 
 ➕ Ajouter une touche à automatiser
 
@@ -30,7 +30,7 @@ Définissez un délai personnalisé (en secondes) entre chaque exécution
 Cliquez sur “Ajouter Touche”
 
 
-🖱️ Configurer les clics de souris :
+🖱️ **Configurer les clics de souris :**
 
 Dans la section "2. Souris", sélectionnez :
 
@@ -44,7 +44,7 @@ Choisissez un délai entre les clics
 
 
 
-🔁 Activer/Désactiver la boucle 
+🔁 **Activer/Désactiver la boucle : **
 
 Dans la section "3. Boucle", cochez ou décochez "Activer la boucle"
 
@@ -54,7 +54,7 @@ Dans la section "3. Boucle", cochez ou décochez "Activer la boucle"
 
 
 
-⌨️ Définir le raccourci global : 
+⌨️ **Définir le raccourci global : **
 
 Dans la section "4. Raccourci", entrez la touche à utiliser pour démarrer/arrêter
 
@@ -63,7 +63,7 @@ Par défaut : F8
 
 
 
-▶️ Lancer ou arrêter l'exécution : 
+▶️ **Lancer ou arrêter l'exécution : **
 
 Cliquez sur "Démarrer" pour lancer
 
@@ -73,7 +73,7 @@ Ou utilisez le raccourci clavier global
 
 
 
-📦 Version Pro : 
+📦 **Version Pro : **
 
 Débloquez les fonctionnalités avancées :
 
@@ -87,7 +87,7 @@ Ajout de plus de 2 touches
 
 
 
-❓ Questions fréquentes (FAQ)
+❓ **Questions fréquentes (FAQ) : **
 
 Q : Pourquoi je ne peux ajouter que 2 touches ?
 
