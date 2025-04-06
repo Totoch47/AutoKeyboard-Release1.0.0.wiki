@@ -1,81 +1,120 @@
-📘 AutoKeyboard – Guide d’utilisation
-Bienvenue sur le guide officiel d’AutoKeyboard, un logiciel d’automatisation du clavier et de la souris, simple, puissant et personnalisable.
+                                             📘 Wiki – Utilisation de AutoKeyboard
 
-🖥️ Interface principale
-L’interface se divise en 4 sections principales :
 
-1. 🎹 Clavier
-Entrez une touche (ex. a, b, enter)
+🎯 Qu'est-ce qu'AutoKeyboard ?
 
-Définissez un délai personnalisé entre les frappes
+AutoKeyboard est un outil simple et intuitif permettant d’automatiser des actions clavier et souris, avec possibilité de les exécuter en boucle, à l’aide d’un raccourci clavier.
 
-Cliquez sur Ajouter Touche
 
-🔓 Limite gratuite : 2 touches maximum
+🖥️ Interface générale :
 
-2. 🖱️ Souris
-Choisissez le type de clic à automatiser :
+L’interface est divisée en 4 sections principales :
 
-Aucun
+Clavier : Ajoutez des touches à simuler avec un délai personnalisé
 
-Gauche
+Souris : Choisissez le type de clic à répéter (aucun, gauche ou droit)
 
-Droit
+Boucle : Activez ou désactivez la répétition en boucle
 
-Spécifiez un délai entre les clics
+Raccourci : Définissez une touche globale pour démarrer/arrêter l'exécution
 
-3. 🔁 **Boucle**
-Activez la case "Activer la boucle" pour répéter les actions
 
-Si décoché : une seule exécution
+🚀 Utilisation rapide :
 
-4. ⌨️ **Raccourci global**
-Définissez la touche de raccourci pour démarrer/arrêter l’exécution
+➕ Ajouter une touche à automatiser
+
+Dans la section "1. Clavier", entrez une touche (ex: a, b, enter)
+
+Définissez un délai personnalisé (en secondes) entre chaque exécution
+
+Cliquez sur “Ajouter Touche”
+
+
+🖱️ Configurer les clics de souris :
+
+Dans la section "2. Souris", sélectionnez :
+
+Aucun : pas de clics automatisés
+
+Gauche : clics gauche en boucle
+
+Droit : clics droit en boucle
+
+Choisissez un délai entre les clics
+
+
+
+🔁 Activer/Désactiver la boucle 
+
+Dans la section "3. Boucle", cochez ou décochez "Activer la boucle"
+
+✅ Coché = exécution continue
+
+❌ Décoché = exécution unique de chaque action
+
+
+
+⌨️ Définir le raccourci global : 
+
+Dans la section "4. Raccourci", entrez la touche à utiliser pour démarrer/arrêter
 
 Par défaut : F8
 
-▶️ **Démarrer ou arrêter**
-Cliquez sur Démarrer / Arrêter
+
+
+
+▶️ Lancer ou arrêter l'exécution : 
+
+Cliquez sur "Démarrer" pour lancer
+
+Cliquez sur "Arrêter" pour arrêter
 
 Ou utilisez le raccourci clavier global
 
-🛠️ Version Pro
-Débloquez toutes les fonctionnalités :
 
-Plus de 2 touches clavier
 
-Fonctions avancées à venir
+📦 Version Pro : 
 
-🎁 Disponible pour 1€ soon
+Débloquez les fonctionnalités avancées :
 
-🛡️ Vérification d’intégrité
-Pour vérifier le fichier .exe téléchargé :
+Ajout de plus de 2 touches
 
-Téléchargez SHA256.txt dans la [release GitHub](https://github.com/ton-pseudo/AutoKeyboard/releases)
+(Fonctionnalités futures...)
 
-Comparez avec le hash :
+🔓 Version gratuite : maximum 2 touches
 
-Sous Windows :
+➡️ Disponible à 1€ prochainement.
+
+
+🔒 Intégrité du fichier
+
+Pour vérifier le fichier téléchargé :
+
+Télécharger SHA256.txt sur GitHub
+
+Sur Windows :
+
 bash
 Copier
 Modifier
 CertUtil -hashfile AutoKeyboard.exe SHA256
-Sous Linux :
+Sur Linux :
+
 bash
 Copier
 Modifier
 sha256sum AutoKeyboard.exe
+Comparez avec le hash du fichier.
 
+❓ Questions fréquentes (FAQ)
+Q : Pourquoi je ne peux ajouter que 2 touches ?
 
-❓ **FAQ**
-Pourquoi je ne peux pas ajouter plus de 2 touches ?
+La version gratuite est limitée. Passez à la version Pro pour débloquer cette limite.
 
-Limite de la version gratuite.
+Q : L’application ne clique pas ou ne tape rien ?
 
-L'application ne fonctionne pas ?
+Assurez-vous qu’AutoKeyboard a les permissions administrateur.
 
-Essayez de l’exécuter en tant qu’administrateur.
+Q : Puis-je l'utiliser sur plusieurs PC ?
 
-Puis-je l'utiliser sur plusieurs machines ?
-
-Oui. La licence Pro est liée à un code unique d’activation.
+Oui, mais la licence Pro est liée à un code d’activation unique.
