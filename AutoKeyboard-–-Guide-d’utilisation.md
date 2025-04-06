@@ -86,27 +86,9 @@ Ajout de plus de 2 touches
 ➡️ Disponible à 1€ prochainement.
 
 
-🔒 Intégrité du fichier
-
-Pour vérifier le fichier téléchargé :
-
-Télécharger SHA256.txt sur GitHub
-
-Sur Windows :
-
-bash
-Copier
-Modifier
-CertUtil -hashfile AutoKeyboard.exe SHA256
-Sur Linux :
-
-bash
-Copier
-Modifier
-sha256sum AutoKeyboard.exe
-Comparez avec le hash du fichier.
 
 ❓ Questions fréquentes (FAQ)
+
 Q : Pourquoi je ne peux ajouter que 2 touches ?
 
 La version gratuite est limitée. Passez à la version Pro pour débloquer cette limite.
